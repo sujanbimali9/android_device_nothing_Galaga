@@ -32,6 +32,9 @@ remote_provisioning.strongbox.rkp_only=1
 # NT
 ro.product.brand_device_name=CMF by Nothing Phone 2 Pro
 
+# Thermal
+persist.sys.sltntc.enable=1
+
 # Zram
 mm.zram.maintenance.first_delay_seconds=86400
 mm.zram.maintenance.periodic_delay_seconds=86400
