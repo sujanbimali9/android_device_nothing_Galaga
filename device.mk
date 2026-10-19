@@ -373,6 +373,8 @@ PRODUCT_PACKAGES += \
     wpa_supplicant \
     wlan_assistant
 
+PRODUCT_PACKAGES += \
+    wpa_supplicant.conf
 
 PRODUCT_PACKAGES += \
     libwifi-hal-wrapper

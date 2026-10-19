@@ -1578,7 +1578,6 @@ vendor/etc/init/init.wlan_drv.rc
 vendor/etc/vintf/manifest/CommandService.xml
 
 vendor/etc/wifi/p2p_supplicant_overlay.conf
-vendor/etc/wifi/wpa_supplicant.conf
 vendor/etc/wifi/wpa_supplicant_overlay.conf
 vendor/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
