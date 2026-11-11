@@ -31,4 +31,5 @@ ro.build.nothing.feature.diff.product.GalagaIND=0x10000000000000000000000L
 ro.build.nothing.feature.diff.product.GalagaJPN=0x120000000000000000000000L
 
 # Wifi
+wifi.aware.interface=aware_data0
 wifi.tethering.interface=ap0
