@@ -75,6 +75,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libmnl.so', 'libmnl-mtk.so'),
     'vendor/etc/displayconfig/display_id_4627039422300187648.xml': blob_fixup()
         .regex_replace('<transitionPoint>0.6</transitionPoint>', '<transitionPoint>0.840537</transitionPoint>'),
+    'vendor/etc/init/thermal-mediatek.rc': blob_fixup()
+        .regex_replace( r'/vendor/bin/hw/android\.hardware\.thermal-service\.mediatek', '/vendor/bin/hw/android.hardware.thermal-service.mediatek-stock', ),
     'vendor/lib64/hw/audio.primary.mediatek.so': blob_fixup()
         .replace_needed('libalsautils.so', 'libalsautils-stock.so')
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so')
