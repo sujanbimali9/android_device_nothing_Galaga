@@ -1580,7 +1580,6 @@ vendor/etc/vintf/manifest/CommandService.xml
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/wpa_supplicant_overlay.conf
 vendor/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
 
 # WiFi (Firmware)
 vendor/firmware/txpowerctrl.cfg
