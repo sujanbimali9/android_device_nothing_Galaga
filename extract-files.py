@@ -79,6 +79,9 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace( r'/vendor/bin/hw/android\.hardware\.thermal-service\.mediatek', '/vendor/bin/hw/android.hardware.thermal-service.mediatek-stock', ),
     'vendor/lib64/hw/android.hardware.soundtrigger3-impl.so': blob_fixup()
         .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk-mtk.so'),
+    'vendor/lib64/hw/audio.bluetooth.mediatek.so': blob_fixup()
+        .replace_needed('libbluetooth_audio_session.so', 'libbluetooth_audio_session-v34.so')
+        .binary_regex_replace(b'BTAudiosuspend', b'A2dpSuspended\x00'),
     'vendor/lib64/hw/audio.primary.mediatek.so': blob_fixup()
         .replace_needed('libalsautils.so', 'libalsautils-mtk.so')
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so')
@@ -115,6 +118,8 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_lock')
         .clear_symbol_version('AHardwareBuffer_release')
         .clear_symbol_version('AHardwareBuffer_unlock'),
+    'vendor/lib64/libbluetooth_audio_session-v34.so': blob_fixup()
+        .replace_needed('libbluetooth_audio_session_aidl.so', 'libbluetooth_audio_session_aidl-v34.so'),
     (
         'vendor/lib64/libcodec2_mtk_vdec.so',
         'vendor/lib64/libcodec2_mtk_venc.so',
