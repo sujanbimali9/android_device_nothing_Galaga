@@ -1,4 +1,4 @@
-# All proprietary files from this list are from Galaga_B4.1-260928-1137
+# All proprietary files from this list are from Galaga_B4.1-261028-1604
 
 apusys.img;AB
 ccu.img;AB
@@ -8,7 +8,7 @@ connsys_wifi.img;AB
 dpm.img;AB
 gpueb.img;AB
 gz.img;AB
-lk.img;AB|d21d65b6b2fb2a207f1ddb1e9b13ce36a14eeb65
+lk.img;AB|3c96e4a1ea1750c85715f48ddc138e4c7f8574e6
 logo.img;AB
 mcf_ota.img;AB
 mcupm.img;AB
