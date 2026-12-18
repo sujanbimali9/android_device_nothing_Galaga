@@ -168,6 +168,11 @@ $(call soong_config_set,lineage_health,charging_control_charging_path,/proc/char
 PRODUCT_PACKAGES += \
     vendor.lineage.health-service.default
 
+# HIDL
+PRODUCT_PACKAGES += \
+    android.hidl.allocator@1.0-service \
+    hwservicemanager
+
 # HotwordEnrollement
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/permissions/privapp-permissions-hotword.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-hotword.xml
