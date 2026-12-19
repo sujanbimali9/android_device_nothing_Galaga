@@ -24,12 +24,17 @@ namespace_imports = [
     'hardware/mediatek/libmtkperf_client'
 ]
 
+def lib_fixup_system_suffix(lib: str, partition: str, *args, **kwargs):
+    return f'{lib}_system' if partition in ['system', 'system_ext', 'product'] else None
+
+
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'vendor' else None
 
 
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
+    'libaudiofoundation': lib_fixup_system_suffix,
     'vendor.mediatek.hardware.videotelephony-v1-ndk': lib_fixup_vendor_suffix,
 }
 
