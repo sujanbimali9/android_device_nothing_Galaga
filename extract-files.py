@@ -35,7 +35,7 @@ def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     'libaudiofoundation': lib_fixup_system_suffix,
-    'vendor.mediatek.hardware.videotelephony-v1-ndk': lib_fixup_vendor_suffix,
+    'vendor.mediatek.hardware.videotelephony-V1-ndk': lib_fixup_vendor_suffix,
 }
 
 blob_fixups: blob_fixups_user_type = {
